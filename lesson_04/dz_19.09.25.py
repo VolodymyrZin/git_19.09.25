@@ -71,9 +71,7 @@ print(second_position)
 Збережіть результат у змінній adwentures_of_tom_sawer_sentences
 """
 text = adwentures_of_tom_sawer
-text = text.replace('!', '.')
-text = text.replace('?', '.')
-text = text.replace(';', ' ')
+text = text.replace('!', '.').replace('?', '.').replace(';', ' ')
 adwentures_of_tom_sawer_sentences = text.split('.')
 print(adwentures_of_tom_sawer_sentences)
 
